@@ -1,5 +1,10 @@
 # Vince Hamilton
 
+## Contact
+
+* Email
+* Phone
+
 ##Bio
 
 Short description 
@@ -13,3 +18,4 @@ Short description
 
 * Experience A
 * Experience B
+
